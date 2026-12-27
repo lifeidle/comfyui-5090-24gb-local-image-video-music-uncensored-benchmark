@@ -1,90 +1,92 @@
-# RTX 5090 Laptop（24 GB）上的 ComfyUI —— MiniMax H3 · Qwen-Image · Wan 2.2
+# ComfyUI 在 RTX 5090 Laptop（24 GB）上 —— 本地最佳模型实测
 
-> 中文版 · [English README](README.md)
+> 中文首页 · [English homepage](README.md) · 📖 [完整手册（110 KB）](README_EN.md) · 🌐 [交互式站点](index.html)
 
-一份真实的单机测试记录：在一台 **Windows 笔记本（RTX 5090 24 GB 显存）** 上跑
-ComfyUI 的全部实测数据——耗时、模型清单、工作流 JSON、升级历史——全部取自本机
-日志与实际产出，不是营销页面的数字。凡是来自厂商或社区的第三方数据，文档里都
-会明确标注来源。
+本页全部内容都在**一台 Windows 笔记本**上跑出来的——RTX 5090 Laptop
+（24 GB）、ComfyUI **v0.50.0**、`http://127.0.0.1:8188`。耗时取自本机
+`comfyui*.log` 的 `Prompt executed in …`。标 **● 本机实测** 的行是实测；
+标 **◐ 第三方** 的行来自厂商/社区数据，未在本机复测。
 
-## 仓库里有什么
+## 🎯 三张图直接选
+
+### 1. 质量最佳
+
+![质量最佳](assets/zh/pick-quality.svg)
+
+### 2. 速度最佳
+
+![速度最佳](assets/zh/pick-speed.svg)
+
+### 3. 非审查最佳（能力研究）
+
+![非审查最佳](assets/zh/pick-uncensored.svg)
+
+> ⚠ 非审查合并模型继承基座许可，非无条件可商用。ComfyUI-Manager 内置清单
+> **0 条**非审查条目，需手动从 Hugging Face / Civitai 下载到 `models/`。
+
+## 📸 本机真实产出
+
+| 图片 | 说明 |
+|---|---|
+| ![Qwen-Image 2512 vs 2.1 同提示词](assets/shots/cmp_qwen2512_vs_21.jpg) | 中文文字渲染，同提示词、同 1328² |
+| ![Qwen-Image 2512 海报](assets/shots/qwen2512_poster.jpg) | Qwen-Image 2512 FP8，50 步 |
+| ![FLUX.2 Klein 9B 编辑](assets/shots/flux2klein9b_edit.jpg) | FLUX.2 Klein 9B 编辑 |
+| ![视频：一个提示词三条线](assets/shots/cmp_video_3way.jpg) | H3 / LTX / Wan 并排对比 |
+| ![SeedVR2 4 倍放大](assets/shots/cmp_seedvr2_4x.jpg) | SeedVR2 3B INT8，768² → 3072² |
+
+## 🆕 最新已验证模型（2026 年 12 月）
+
+| 模型 | 本地文件 | 已验证运行 |
+|---|---|---|
+| Qwen-Image 2.1 Omni v0.2 INT8 ConvRot | `diffusion_models/qwen-image-2.1-omni-v0.2-INT8-ConvRot-comfy.safetensors`（7.26 GB） | 1024²，35 步，er_sde，CFG 5 — **54.2 s** |
+| MiniMax H3 · 10Eros INT8 ConvRot HQ | `diffusion_models/10Eros_Max_H3_FL2VA-INT8-ConvRot-HQ.safetensors`（23.52 GB） | T2V 480×272 **24.1 s** / I2V 864×480 **56.2 s** |
+| LTX-2.5 Uncensored v1.1 INT8 | `diffusion_models/ltx25_uncensored_v1.1-int8.safetensors`（21.47 GB） | 768×512，97 帧 — **119.3 s** |
+| Qwen-Image 2512 FP8 + Lightning | `qwen_image_2512_fp8_e4m3fn.safetensors` + Lightning LoRA | 1328²，4 步 — **12.2 s**（50 步为 206.7 s） |
+| Hunyuan3D v2.1 | `checkpoints/hunyuan_3d_v2.1.safetensors` | 图转 GLB，**11.4–24.1 s** |
+| Stable Audio 3 Medium | `checkpoints/stable_audio_3_medium.safetensors` | 环境音提示词 — **约 1.6 s** 每个 |
+
+完整清单（532 GB，92 个权重文件）：[`docs/models.md`](docs/models.md)。
+
+## ⚡ 三条规则
+
+1. **24 GB 上质量优先默认选 INT8 ConvRot。** NVFP4 主要换显存余量，不是提速
+   （且必须配 CUDA 13 + 新版 torch/comfy-kitchen）。见
+   [`docs/comparisons.md`](docs/comparisons.md)。
+2. **蒸馏 / Turbo 变体改变游戏规则** —— Qwen-Image 2512 + Lightning 快 17 倍；
+   LTX-2.5 用 12 步 × 121 帧（260 s）替代 20 步 × 169 帧（681 s），画质几乎无差。
+3. **动态显存加载让 20 GB+ 模型也能跑** —— MiniMax H3 分阶段约 22 GB 权重，
+   仍可在 24 GB 笔记本卡上正常运行。
+
+## 📂 仓库结构
 
 | 路径 | 内容 |
 |---|---|
-| `workflows/` | 从 `D:\ComfyUI\user\workflows` 原样拷贝的 API 格式工作流 JSON（可用 `/prompt` 或 `run_workflow.py` 提交） |
-| `docs/environment.md` | 硬件、系统、Python/torch、ComfyUI 版本、自定义节点、目录结构 |
-| `docs/models.md` | 各模型家族清单、量化方式、显存占用、许可 |
-| `docs/test-results.md` | 实测运行记录：图像、视频、音频、3D，耗时均取自 `comfyui*.log` |
-| `docs/comparisons.md` | 量化与模型对比（本机实测 vs 第三方数据分开标注） |
-| `docs/changelog.md` | ComfyUI 与模型升级历史（0.43.0 → 0.49.0 → 0.50.0） |
-| `samples/` | 本机输出索引 + 机器生成的模型清单快照 |
+| `workflows/` | 40+ 个 API 格式工作流 JSON（用 `/prompt` 或 `scripts/run_workflow.py` 提交） |
+| `data/` | 基准表格、覆盖度审计、下载清单、许可说明 |
+| `docs/` | 环境、模型清单、实测结果、对比、升级记录、A/B 方法论 |
+| `scripts/` / `tools/` | 下载器、工作流生成器、图表生成器、A/B 指标工具 |
+| `assets/` | 选型图（`en/` + `zh/`）与真实产出截图 |
+| `samples/` | 输出索引 + 机器生成的模型清单快照 |
 
-样张媒体（PNG/MP4/MP3/GLB）保留在本机磁盘，仓库只放工作流、文档与清单，
-以便复现整套配置。本机 `output` 目录共 415 个文件，见 `samples/README.md`。
-
-## 硬件与运行环境（实测）
-
-- **显卡：** NVIDIA GeForce RTX 5090 Laptop GPU，24,463 MiB 显存，驱动 621.47，
-  CUDA UMD 13.5（Blackwell，计算能力 12.0）
-- **ComfyUI：** v0.50.0，位于 `D:\ComfyUI`，监听 `http://127.0.0.1:8188`
-- **Python：** `D:\aigc\venv` 内 3.11.9（torch 2.14.1+cu130 / CUDA 13.0）
-- **模型：** `D:\models\comfyui-models`（`D:\ComfyUI\models` 的 Junction），
-  532 GB，92 个权重文件
-- **自定义节点：** ComfyUI-Manager、ComfyUI-KJNodes、ComfyUI-SnapRef-Moss、
-  ComfyUI-segment-anything-2、comfyui_controlnet_aux
-
-## 头条实测结果（取自日志）
-
-| 任务 | 模型 | 参数 | 用时 |
-|---|---|---|---|
-| 文生图 1328² | Qwen-Image 2512 FP8 | 50 步，CFG 4.0 | **206.7 s** |
-| 文生图 1328² | Qwen-Image 2512 FP8 + Lightning LoRA | 4 步，CFG 1.0 | **12.2 s**（快 17 倍） |
-| 文生图 1024² | FLUX.1-dev FP8 | 20 步，CFG 1.0 | 32.1 s |
-| 文生图 1024² | Qwen-Image 2.1 Omni v0.2 INT8 ConvRot | 35 步，er_sde，CFG 5 | 54.2 s |
-| 图生视频 864×480 | MiniMax H3（10Eros INT8 ConvRot HQ） | 8 步，res_multistep | 56.2 s |
-| 文生视频 480×272 | MiniMax H3（10Eros INT8 ConvRot HQ） | 8 步 | 24.1 s |
-| 文生视频 768×512 | LTX-2.5 Uncensored INT8 | 8 步 ManualSigmas | 119.3 s |
-| 图转 3D（GLB） | Hunyuan3D v2.1 | 单次 | 11.4–24.1 s |
-| 歌曲 90 s / 48 kHz | ACE-Step 1.5 XL Turbo | — | 批量生成 |
-| 歌曲 167.5 s | YuE2 3B INT8 ConvRot | 40 步，dpm_2 | 全曲生成 |
-
-完整表格、注意事项与日志出处见 [`docs/test-results.md`](docs/test-results.md)。
-
-## 核心结论
-
-1. **24 GB 上质量优先默认选 INT8 ConvRot。** 本机实测它在保真度上普遍优于
-   NVFP4（有时也更快）；NVFP4 主要换来显存余量。见
-   [`docs/comparisons.md`](docs/comparisons.md)。
-2. **蒸馏 / Turbo 变体改变游戏规则。** Qwen-Image 2512 + Lightning 从 50 步降到
-   4 步，快 17 倍；LTX-2.5 用 12 步 × 121 帧 260 s，替代 20 步 × 169 帧的
-   681 s，画质几乎无差。
-3. **动态显存加载让 20 GB+ 模型也能跑。** MiniMax H3 峰值分阶段约 22 GB 权重，
-   靠卸载/回载在 24 GB 笔记本卡上正常运行。
-4. **NVFP4 必须配 CUDA 13 + 新版 torch/comfy-kitchen**，否则回退反量化，
-   可能比 FP8 还慢。
-
-## 快速复现
+## 🚀 快速复现
 
 ```bat
-:: 启动 ComfyUI（已装在 D:\ComfyUI）
-D:\ComfyUI\start_comfyui.bat
+:: ComfyUI 已装在 D:/ComfyUI（v0.50.0）
+D:/ComfyUI/start_comfyui.bat
 :: 用 API 提交工作流 JSON，例如：
-D:\aigc\venv\Scripts\python.exe D:\aigc\run_workflow.py workflows\qwen_image_2512_lightning_4steps.json
+D:/aigc/venv/Scripts/python.exe scripts\run_workflow.py workflows\qwen_image_2512_lightning_4steps.json
 ```
 
-`workflows/` 里的全部文件都是 API 格式 payload
-（`{"1": {"class_type": ..., "inputs": {...}}}`），不是 UI 格式的图。
-文件内引用的模型文件名与 `docs/models.md` 的本地清单一一对应。
+工作流是 API 格式 payload（`{"1": {"class_type": ..., "inputs": {...}}}`），
+不是 UI 格式的图。文件内引用的模型名与 [`docs/models.md`](docs/models.md) 一致。
 
-## 范围与诚实说明
+## 📜 历史
 
-- 耗时均为本机日志中单次运行的 `Prompt executed in …` 数值，笔记本 GPU +
-  动态显存加载环境，仅供参考，不是基准测试级数据。
-- 部分对比数据来自厂商/社区（文档中已标注），只有标「本机」的行是实测。
-- 去审查（uncensored）模型仅在本机做能力研究；仓库只记录模型名、量化方式、
-  参数与耗时，不包含相关提示词或生成媒体。
+ComfyUI **0.43.0 → 0.49.0 → 0.50.0**；2026 年 12 月淘汰约 180 GB 过时模型。
+见 [`docs/changelog.md`](docs/changelog.md) 与完整手册 [`README_EN.md`](README_EN.md)。
 
 ## 许可
 
-本仓库的文档与工作流 JSON 仅供参考、按现状提供。模型权重保留各自的许可
-（见 `docs/models.md`），仓库不分发任何权重文件。
+文档与工作流 JSON 仅供参考、按现状提供。模型权重保留各自的许可
+（见 `data/licences-and-video-comparison.md` 与 `docs/models.md`），
+仓库不分发任何权重文件。
