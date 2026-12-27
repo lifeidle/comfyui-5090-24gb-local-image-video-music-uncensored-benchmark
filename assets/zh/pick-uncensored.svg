@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="640" viewBox="0 0 1060 640">
+<rect width="1060" height="640" fill="#0d1117"/>
+<text x="40" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#f0f6fc">🔓 非审查最佳 —— 能力研究选型（24 GB）</text>
+<text x="40" y="80" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#8b949e">仅用于能力研究。涉及许可 / 地区限制——先读各模型 LICENSE。★ = 本机已验证。</text>
+<rect x="40" y="88" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">图像 · ★ 本机已验证</text>
+<text x="78" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">7.26 GB · 649 keys · Qwen 研究许可</text>
+<text x="330" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Qwen-Image 2.1 Omni v0.2 INT8 ConvRot</text>
+<text x="330" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">满画质、原生非审查，1024² 54.2 s</text>
+<text x="58" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#f0b429">★</text>
+<text x="560" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">54.2 s</text>
+<rect x="880" y="100" width="140" height="22" rx="11" fill="#10230f"/><text x="950" y="115" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#3fb950">★ 已验证</text>
+<rect x="40" y="160" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">图像 · Turbo（8 步）</text>
+<text x="78" y="208" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">4.20 GB（NVFP4）· 8 步 · CFG 1 · ManualSigmas</text>
+<text x="330" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Qwen-Image 2.1 Turbo NVFP4 / INT8</text>
+<text x="330" y="208" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">最快的非审查图像线；NVFP4 只省显存</text>
+
+<text x="560" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">8 步</text>
+<rect x="880" y="172" width="140" height="22" rx="11" fill="#2a2109"/><text x="950" y="187" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#d29922">◐ 第三方</text>
+<rect x="40" y="232" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">图像 · Krea 2</text>
+<text x="78" y="280" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">13.49 GB · 约 18 GB 显存</text>
+<text x="330" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Krea 2 非审查 · INT8 ConvRot</text>
+<text x="330" y="280" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">相似度 96.2% vs NVFP4 63.7%（社区）</text>
+
+<text x="560" y="268" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">3.05 s</text>
+<rect x="880" y="244" width="140" height="22" rx="11" fill="#2a2109"/><text x="950" y="259" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#d29922">◐ 第三方</text>
+<rect x="40" y="304" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">视频 + 音频 · ★ 本机已验证</text>
+<text x="78" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">23.52 GB · Heretic NVFP4 编码器 15.68 GB</text>
+<text x="330" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">MiniMax H3 · 10Eros INT8 ConvRot HQ</text>
+<text x="330" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">质量优先；动态显存分阶段 22 GB</text>
+<text x="58" y="336" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#f0b429">★</text>
+<text x="560" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">24.1 / 56.2 s</text>
+<rect x="880" y="316" width="140" height="22" rx="11" fill="#10230f"/><text x="950" y="331" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#3fb950">★ 已验证</text>
+<rect x="40" y="376" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">视频 + 音频 · ★ 本机已验证</text>
+<text x="78" y="424" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">21.47 GB DiT + Gemma4 INT8 13.16 GB</text>
+<text x="330" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">LTX-2.5 Uncensored v1.1 INT8</text>
+<text x="330" y="424" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">最新 LTX 代际，音视频联合</text>
+<text x="58" y="408" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#f0b429">★</text>
+<text x="560" y="412" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">119.3 s</text>
+<rect x="880" y="388" width="140" height="22" rx="11" fill="#10230f"/><text x="950" y="403" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#3fb950">★ 已验证</text>
+<rect x="40" y="448" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="474" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">视频 · 速度档</text>
+<text x="78" y="496" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">12.53 GB</text>
+<text x="330" y="474" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">10Eros 8 步 Turbo NVFP4（H3）</text>
+<text x="330" y="496" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">短片 8 步 Turbo</text>
+
+<text x="560" y="484" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">8 步</text>
+<rect x="880" y="460" width="140" height="22" rx="11" fill="#2a2109"/><text x="950" y="475" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#d29922">◐ 第三方</text>
+<rect x="40" y="520" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="546" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">视频 · LTX-2.3 基座</text>
+<text x="78" y="568" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">约 19.5 GB</text>
+<text x="330" y="546" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Sulphur-2 蒸馏 NVFP4</text>
+<text x="330" y="568" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">作者注：NVFP4 只省显存，不提速</text>
+
+<text x="560" y="556" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">—</text>
+<rect x="880" y="532" width="140" height="22" rx="11" fill="#2a2109"/><text x="950" y="547" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#d29922">◐ 第三方</text>
+<rect x="40" y="592" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">文本编码器（即插即用）</text>
+<text x="78" y="640" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">Qwen3-VL 32B Heretic · Gemma4 12B 非审查</text>
+<text x="330" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Heretic NVFP4 / INT8 编码器</text>
+<text x="330" y="640" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">NVFP4 主要为给主模型腾显存</text>
+
+<text x="560" y="628" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">—</text>
+<rect x="880" y="604" width="140" height="22" rx="11" fill="#2a2109"/><text x="950" y="619" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#d29922">◐ 第三方</text>
+<text x="40" y="616" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#8b949e">⚠ 非审查合并模型继承基座许可，非无条件可商用。ComfyUI-Manager 内置清单 0 条非审查条目，需手动下载。</text>
+</svg>
