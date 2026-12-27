@@ -1,0 +1,554 @@
+[
+  {
+    "category": "diffusion_models",
+    "file": "10Eros_Max_H3_FL2VA-INT8-ConvRot-HQ.safetensors",
+    "size_gb": 23.52,
+    "modified": "2026-12-24"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "acestep_v1.5_turbo.safetensors",
+    "size_gb": 4.79,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "acestep_v1.5_xl_turbo_bf16.safetensors",
+    "size_gb": 9.97,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "flux-2-klein-4b-fp8.safetensors",
+    "size_gb": 4.07,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "flux2-klein-9b-bf16.safetensors",
+    "size_gb": 18.16,
+    "modified": "2026-12-16"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "hunyuanvideo1.5_480p_t2v_fp16.safetensors",
+    "size_gb": 16.65,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "kandinsky5lite_t2v_sft_5s.safetensors",
+    "size_gb": 4.57,
+    "modified": "2026-10-05"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "ltx-2.5-22b-distilled-nvfp4.safetensors",
+    "size_gb": 18.72,
+    "modified": "2026-12-16"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "ltx25_uncensored_v1.1-int8.safetensors",
+    "size_gb": 21.47,
+    "modified": "2026-12-25"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+    "size_gb": 20.97,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "minimax_h3_fl2va_pruned_nvfp4_convrot_int8.safetensors",
+    "size_gb": 20.07,
+    "modified": "2026-12-16"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "minimax_music3_dit_int8_convrot.safetensors",
+    "size_gb": 2.5,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "moss_image_sft_int8_convrot.safetensors",
+    "size_gb": 5.41,
+    "modified": "2026-12-17"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "moss_image_sft_nvfp4.safetensors",
+    "size_gb": 4.49,
+    "modified": "2026-12-17"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "pid_flux2_1024_to_4096_4step_bf16.safetensors",
+    "size_gb": 2.73,
+    "modified": "2026-10-05"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "pid_flux2_512_to_2048_4step_bf16.safetensors",
+    "size_gb": 2.73,
+    "modified": "2026-10-05"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "pixeldit_1300m_1024px_bf16.safetensors",
+    "size_gb": 2.6,
+    "modified": "2026-10-05"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "qwen-image-2.1-omni-v0.2-INT8-ConvRot-comfy.safetensors",
+    "size_gb": 7.26,
+    "modified": "2026-12-24"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "qwen_image_2.1_nvfp4.safetensors.meta",
+    "size_gb": 0.0,
+    "modified": "2026-12-16"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "qwen_image_2.1_nvfp4.safetensors.parts",
+    "size_gb": 4.2,
+    "modified": "2026-12-16"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "qwen_image_2512_fp8_e4m3fn.safetensors",
+    "size_gb": 20.43,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "qwen_image_nvfp4.safetensors",
+    "size_gb": 19.77,
+    "modified": "2026-12-16"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "seedvr2_3b_int8_convrot.safetensors",
+    "size_gb": 3.46,
+    "modified": "2026-10-05"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "wan2.2_animate_14B_int8_convrot.safetensors",
+    "size_gb": 18.41,
+    "modified": "2026-10-11"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "wan2.2_i2v_high_noise_14B_nvfp4.safetensors",
+    "size_gb": 8.86,
+    "modified": "2026-12-16"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "wan2.2_i2v_low_noise_14B_nvfp4.safetensors",
+    "size_gb": 8.86,
+    "modified": "2026-12-16"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "wan2.2_ti2v_5B_fp16.safetensors",
+    "size_gb": 10.0,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "z_image_turbo_int8_convrot.safetensors",
+    "size_gb": 6.2,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "diffusion_models",
+    "file": "z_image_turbo_nvfp4.safetensors",
+    "size_gb": 4.51,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "checkpoints",
+    "file": "ace_music_v1_flash_int8_convrot.safetensors",
+    "size_gb": 6.92,
+    "modified": "2026-12-16"
+  },
+  {
+    "category": "checkpoints",
+    "file": "flux1-dev-fp8.safetensors",
+    "size_gb": 17.25,
+    "modified": "2026-09-21"
+  },
+  {
+    "category": "checkpoints",
+    "file": "hunyuan_3d_v2.1.safetensors",
+    "size_gb": 7.37,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "checkpoints",
+    "file": "stable_audio_3_medium.safetensors",
+    "size_gb": 9.22,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "checkpoints",
+    "file": "yue2_3b_int8_convrot.safetensors",
+    "size_gb": 3.96,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "byt5_small_glyphxl_fp16.safetensors",
+    "size_gb": 0.44,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "clip_g.safetensors",
+    "size_gb": 1.39,
+    "modified": "2026-09-21"
+  },
+  {
+    "category": "text_encoders",
+    "file": "clip_l.safetensors",
+    "size_gb": 0.25,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "ernie-image-prompt-enhancer.safetensors",
+    "size_gb": 6.88,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "gemma4-12b-with-proj-ltx-2.5-int8-convrot.safetensors",
+    "size_gb": 15.37,
+    "modified": "2026-12-16"
+  },
+  {
+    "category": "text_encoders",
+    "file": "gemma4_12b_ltx25_uncensored-int8.safetensors",
+    "size_gb": 13.16,
+    "modified": "2026-12-25"
+  },
+  {
+    "category": "text_encoders",
+    "file": "gemma_2_2b_it_elm_bf16.safetensors",
+    "size_gb": 5.23,
+    "modified": "2026-10-05"
+  },
+  {
+    "category": "text_encoders",
+    "file": "gemma_2_2b_it_elm_fp8_scaled.safetensors",
+    "size_gb": 2.62,
+    "modified": "2026-10-05"
+  },
+  {
+    "category": "text_encoders",
+    "file": "gpt_oss_20b_nvfp4.safetensors",
+    "size_gb": 13.24,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "minimax_music3_text_encoder_pruned_int8_convrot.safetensors",
+    "size_gb": 9.2,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "ministral-3-3b.safetensors",
+    "size_gb": 7.72,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "qwen3.5_2b_bf16.safetensors",
+    "size_gb": 4.55,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "qwen3.5_9b_int8_convrot.safetensors",
+    "size_gb": 9.75,
+    "modified": "2026-11-01"
+  },
+  {
+    "category": "text_encoders",
+    "file": "qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors",
+    "size_gb": 15.68,
+    "modified": "2026-12-24"
+  },
+  {
+    "category": "text_encoders",
+    "file": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+    "size_gb": 15.69,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "qwen3vl_4b_int8_convrot.safetensors",
+    "size_gb": 4.86,
+    "modified": "2026-11-01"
+  },
+  {
+    "category": "text_encoders",
+    "file": "qwen3vl_8b_int8_convrot.safetensors",
+    "size_gb": 9.35,
+    "modified": "2026-10-05"
+  },
+  {
+    "category": "text_encoders",
+    "file": "qwen_0.6b_ace15.safetensors",
+    "size_gb": 1.19,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "qwen_1.7b_ace15.safetensors",
+    "size_gb": 3.71,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+    "size_gb": 9.38,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "qwen_3_4b.safetensors",
+    "size_gb": 8.04,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "qwen_3_4b_fp4_mixed.safetensors",
+    "size_gb": 3.48,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "qwen_3_8b_fp4mixed.safetensors",
+    "size_gb": 6.8,
+    "modified": "2026-12-16"
+  },
+  {
+    "category": "text_encoders",
+    "file": "qwen_3_8b_fp8mixed.safetensors",
+    "size_gb": 8.66,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "qwen_4b_ace15.safetensors",
+    "size_gb": 8.38,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "t5gemma_b_b_ul2.safetensors",
+    "size_gb": 1.19,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "t5xxl_fp8_e4m3fn.safetensors",
+    "size_gb": 4.89,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "text_encoders",
+    "file": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+    "size_gb": 6.74,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "vae",
+    "file": "ace_1.5_vae.safetensors",
+    "size_gb": 0.34,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "vae",
+    "file": "ae.safetensors",
+    "size_gb": 0.34,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "vae",
+    "file": "flux2-vae.safetensors",
+    "size_gb": 0.34,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "vae",
+    "file": "full_encoder_small_decoder.safetensors",
+    "size_gb": 0.25,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "vae",
+    "file": "hunyuan_video_vae_bf16.safetensors",
+    "size_gb": 0.49,
+    "modified": "2026-10-05"
+  },
+  {
+    "category": "vae",
+    "file": "hunyuanvideo15_vae_fp16.safetensors",
+    "size_gb": 2.52,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "vae",
+    "file": "lightvae-lite-h3-decoder-int8-convrot.safetensors",
+    "size_gb": 0.83,
+    "modified": "2026-11-02"
+  },
+  {
+    "category": "vae",
+    "file": "ltx-2.5-audio-vae-bf16.safetensors",
+    "size_gb": 0.36,
+    "modified": "2026-12-16"
+  },
+  {
+    "category": "vae",
+    "file": "ltx-2.5-video-vae-bf16.safetensors",
+    "size_gb": 1.47,
+    "modified": "2026-12-16"
+  },
+  {
+    "category": "vae",
+    "file": "ltx25_uncensored_audio_vae.safetensors",
+    "size_gb": 0.36,
+    "modified": "2026-12-25"
+  },
+  {
+    "category": "vae",
+    "file": "ltx25_uncensored_video_vae.safetensors",
+    "size_gb": 1.47,
+    "modified": "2026-12-25"
+  },
+  {
+    "category": "vae",
+    "file": "minimax_h3_audio_vae_fp32.safetensors",
+    "size_gb": 0.61,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "vae",
+    "file": "minimax_h3_video_vae_fp16.safetensors",
+    "size_gb": 5.21,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "vae",
+    "file": "minimax_music3_dav.safetensors",
+    "size_gb": 0.22,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "vae",
+    "file": "qwen_image_2.1_vae_bf16.safetensors",
+    "size_gb": 0.68,
+    "modified": "2026-10-05"
+  },
+  {
+    "category": "vae",
+    "file": "qwen_image_vae.safetensors",
+    "size_gb": 0.25,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "vae",
+    "file": "seedvr2_ema_vae_fp16.safetensors",
+    "size_gb": 0.5,
+    "modified": "2026-10-05"
+  },
+  {
+    "category": "vae",
+    "file": "wan2.2_vae.safetensors",
+    "size_gb": 1.41,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "vae",
+    "file": "wan_2.1_vae.safetensors",
+    "size_gb": 0.25,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "loras",
+    "file": "Qwen-Image-2512-Lightning-4steps-V1.0-fp32.safetensors",
+    "size_gb": 1.7,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "loras",
+    "file": "Wan21_I2V_14B_lightx2v_cfg_step_distill_lora_rank64.safetensors",
+    "size_gb": 0.74,
+    "modified": "2026-10-11"
+  },
+  {
+    "category": "loras",
+    "file": "hunyuanvideo1.5_t2v_480p_lightx2v_4step_lora_rank_32_bf16.safetensors",
+    "size_gb": 0.34,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "loras",
+    "file": "minimax_h3_fl2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors",
+    "size_gb": 1.96,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "loras",
+    "file": "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+    "size_gb": 1.96,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "loras",
+    "file": "wan2.2_animate_14B_relight_lora_bf16.safetensors",
+    "size_gb": 1.44,
+    "modified": "2026-10-11"
+  },
+  {
+    "category": "loras",
+    "file": "wan2.2_t2v_lightx2v_4steps_lora_v1.1_high_noise.safetensors",
+    "size_gb": 1.23,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "loras",
+    "file": "wan2.2_t2v_lightx2v_4steps_lora_v1.1_low_noise.safetensors",
+    "size_gb": 1.23,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "latent_upscale_models",
+    "file": "hunyuanvideo15_latent_upsampler_1080p.safetensors",
+    "size_gb": 0.2,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "latent_upscale_models",
+    "file": "hunyuanvideo15_latent_upsampler_720p.safetensors",
+    "size_gb": 0.09,
+    "modified": "2026-09-22"
+  },
+  {
+    "category": "latent_upscale_models",
+    "file": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+    "size_gb": 1.0,
+    "modified": "2026-12-16"
+  }
+]
