@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="640" viewBox="0 0 1060 640">
+<rect width="1060" height="640" fill="#0d1117"/>
+<text x="40" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#f0f6fc">⚡ Best speed — RTX 5090 Laptop 24 GB</text>
+<text x="40" y="80" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#8b949e">Fastest local producer per domain. Distilled / Turbo variants change the game.</text>
+<rect x="40" y="88" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">Image · fastest high-res</text>
+<text x="78" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">1328² · 4 steps · CFG 1.0</text>
+<text x="330" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Qwen-Image 2512 FP8 + Lightning LoRA</text>
+<text x="330" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">50 steps → 4 steps: 17× faster than the 50-step run</text>
+<text x="58" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#f0b429">★</text>
+<text x="560" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">12.2 s</text>
+<rect x="880" y="100" width="140" height="22" rx="11" fill="#10230f"/><text x="950" y="115" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#3fb950">● LOCAL</text>
+<rect x="40" y="160" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">Image · fastest overall</text>
+<text x="78" y="208" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">1024² · 30 steps · cfg 4</text>
+<text x="330" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">PixelDiT 1.3B BF16</text>
+<text x="330" y="208" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">Fastest image model in the earlier benchmark batch</text>
+
+<text x="560" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">10.1 s</text>
+<rect x="880" y="172" width="140" height="22" rx="11" fill="#2a2109"/><text x="950" y="187" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#d29922">◐ 3RD-PARTY</text>
+<rect x="40" y="232" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">Image · resident VRAM</text>
+<text x="78" y="280" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">1024² · 8 steps · 8.33 GB resident</text>
+<text x="330" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Z-Image-Turbo NVFP4</text>
+<text x="330" y="280" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">Zero offload — instant start every run</text>
+
+<text x="560" y="268" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">13.8 s</text>
+<rect x="880" y="244" width="140" height="22" rx="11" fill="#2a2109"/><text x="950" y="259" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#d29922">◐ 3RD-PARTY</text>
+<rect x="40" y="304" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">Video + audio · fastest</text>
+<text x="78" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">480×272 · 8 steps · res_multistep</text>
+<text x="330" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">MiniMax H3 · 10Eros INT8 ConvRot HQ</text>
+<text x="330" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">Short clip with native audio in under half a minute</text>
+<text x="58" y="336" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#f0b429">★</text>
+<text x="560" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">24.1 s</text>
+<rect x="880" y="316" width="140" height="22" rx="11" fill="#10230f"/><text x="950" y="331" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#3fb950">● LOCAL</text>
+<rect x="40" y="376" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">Video · 12-step distilled</text>
+<text x="78" y="424" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">1536×1024 · 121 frames · 12 steps</text>
+<text x="330" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">LTX-2.5 NVFP4</text>
+<text x="330" y="424" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">260 s vs 681 s for 20 steps × 169 frames, near-identical</text>
+
+<text x="560" y="412" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">260 s</text>
+<rect x="880" y="388" width="140" height="22" rx="11" fill="#10230f"/><text x="950" y="403" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#3fb950">● LOCAL</text>
+<rect x="40" y="448" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="474" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">Ambience / SFX</text>
+<text x="78" y="496" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">6 ambience prompts</text>
+<text x="330" y="474" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Stable Audio 3 Medium</text>
+<text x="330" y="496" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">River, birds, wind, crowd — one prompt each</text>
+<text x="58" y="480" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#f0b429">★</text>
+<text x="560" y="484" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">1.6 s</text>
+<rect x="880" y="460" width="140" height="22" rx="11" fill="#10230f"/><text x="950" y="475" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#3fb950">● LOCAL</text>
+<rect x="40" y="520" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="546" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">Image → 3D</text>
+<text x="78" y="568" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">single pass</text>
+<text x="330" y="546" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Hunyuan3D v2.1</text>
+<text x="330" y="568" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">Image to GLB in one go</text>
+
+<text x="560" y="556" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">11.4–24.1 s</text>
+<rect x="880" y="532" width="140" height="22" rx="11" fill="#10230f"/><text x="950" y="547" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#3fb950">● LOCAL</text>
+<rect x="40" y="592" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">Music · 90 s song</text>
+<text x="78" y="640" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">90 s · 48 kHz stereo</text>
+<text x="330" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">ACE-Step 1.5 XL Turbo</text>
+<text x="330" y="640" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">Batch of 10 candidates in one session</text>
+
+<text x="560" y="628" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">batch</text>
+<rect x="880" y="604" width="140" height="22" rx="11" fill="#10230f"/><text x="950" y="619" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#3fb950">● LOCAL</text>
+<text x="40" y="616" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#8b949e">● LOCAL = measured on this machine. ◐ 3RD-PARTY = vendor/community figure. Speed on 24 GB is VRAM-bound, not compute-bound — see docs/comparisons.md.</text>
+</svg>
