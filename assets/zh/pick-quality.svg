@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="640" viewBox="0 0 1060 640">
+<rect width="1060" height="640" fill="#0d1117"/>
+<text x="40" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#f0f6fc">🏆 质量最佳 —— RTX 5090 Laptop 24 GB</text>
+<text x="40" y="80" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#8b949e">各领域最佳生产者，本机实测（ComfyUI 0.50.0）。⚠ = 许可 / 地区限制</text>
+<rect x="40" y="88" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">图像 · 满画质 + 中文文字</text>
+<text x="78" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">1328² · 50 步 · CFG 4.0 · 中文海报 30/30</text>
+<text x="330" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Qwen-Image 2512 FP8</text>
+<text x="330" y="136" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">本仓库的中文文字渲染基准</text>
+<text x="58" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#f0b429">★</text>
+<text x="560" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">202.7–296.9 s</text>
+<rect x="880" y="100" width="140" height="22" rx="11" fill="#10230f"/><text x="950" y="115" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#3fb950">● 本机实测</text>
+<rect x="40" y="160" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">图像 · 非审查满画质</text>
+<text x="78" y="208" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">1024² · 35 步 · er_sde · CFG 5</text>
+<text x="330" y="186" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Qwen-Image 2.1 Omni v0.2 INT8 ConvRot</text>
+<text x="330" y="208" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">质量优先的非审查图像线</text>
+<text x="58" y="192" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#f0b429">★</text>
+<text x="560" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">54.2 s</text>
+<rect x="880" y="172" width="140" height="22" rx="11" fill="#10230f"/><text x="950" y="187" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#3fb950">● 本机实测</text>
+<rect x="40" y="232" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">视频 + 音频 · 质量</text>
+<text x="78" y="280" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">8 步 · res_multistep · Heretic NVFP4 编码器</text>
+<text x="330" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">MiniMax H3 · 10Eros INT8 ConvRot HQ</text>
+<text x="330" y="280" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">原生音视频；动态显存分阶段 22 GB</text>
+<text x="58" y="264" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#f0b429">★</text>
+<text x="560" y="268" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">24.1 / 56.2 s</text>
+<rect x="880" y="244" width="140" height="22" rx="11" fill="#10230f"/><text x="950" y="259" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#3fb950">● 本机实测</text>
+<rect x="40" y="304" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">视频 + 音频 · 最新</text>
+<text x="78" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">768×512 · 97 帧 · 8 步 ManualSigmas</text>
+<text x="330" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">LTX-2.5 Uncensored INT8</text>
+<text x="330" y="352" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">最新 LTX 代际，音视频联合</text>
+
+<text x="560" y="340" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">119.3 s</text>
+<rect x="880" y="316" width="140" height="22" rx="11" fill="#10230f"/><text x="950" y="331" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#3fb950">● 本机实测</text>
+<rect x="40" y="376" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">视频 · 旗舰（全球可商用）</text>
+<text x="78" y="424" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">832×480 · 81 帧 · NVFP4 高/低噪</text>
+<text x="330" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Wan 2.2 14B MoE + 4 步 LoRA</text>
+<text x="330" y="424" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">24 GB 上最优的静音视频质量</text>
+
+<text x="560" y="412" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">93.8 s</text>
+<rect x="880" y="388" width="140" height="22" rx="11" fill="#2a2109"/><text x="950" y="403" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#d29922">◐ 第三方</text>
+<rect x="40" y="448" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="474" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">图像编辑</text>
+<text x="78" y="496" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">1024² · Apache 2.0</text>
+<text x="330" y="474" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">FLUX.2 Klein 4B FP8</text>
+<text x="330" y="496" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">可商用的编辑线</text>
+
+<text x="560" y="484" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">—</text>
+<rect x="880" y="460" width="140" height="22" rx="11" fill="#10230f"/><text x="950" y="475" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#3fb950">● 本机实测</text>
+<rect x="40" y="520" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="546" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">音乐 · 全曲</text>
+<text x="78" y="568" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">167.48 s 全曲 · 40 步 · dpm_2</text>
+<text x="330" y="546" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">YuE2 3B INT8 ConvRot</text>
+<text x="330" y="568" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">本机生成的最长完整歌曲</text>
+
+<text x="560" y="556" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">167.5 s</text>
+<rect x="880" y="532" width="140" height="22" rx="11" fill="#10230f"/><text x="950" y="547" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#3fb950">● 本机实测</text>
+<rect x="40" y="592" width="980" height="58" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="78" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#58a6ff">图转 3D（GLB）</text>
+<text x="78" y="640" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">单次 · 19 个主体，0.35–9.6 MB</text>
+<text x="330" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Hunyuan3D v2.1</text>
+<text x="330" y="640" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#9aa7b4">⚠ 排除 EU/UK/KR，≤1M MAU</text>
+
+<text x="560" y="628" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">11.4–24.1 s</text>
+<rect x="880" y="604" width="140" height="22" rx="11" fill="#10230f"/><text x="950" y="619" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#3fb950">● 本机实测</text>
+<text x="40" y="616" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#8b949e">● 本机实测 = comfyui*.log 的 'Prompt executed in' 数值。◐ 第三方 = 厂商/社区数据，未在本机复测。</text>
+</svg>
